@@ -1,0 +1,29 @@
+variable,description
+month,Month-start date for each county-month observation.
+year,"Calendar, geographic or derived analytical variable."
+month_number,"Calendar, geographic or derived analytical variable."
+county,Name of the Kenyan county.
+latitude,Approximate county reference latitude.
+longitude,Approximate county reference longitude.
+population_estimate,"Illustrative population projection, not official population data."
+urbanicity_index,Illustrative index ranging from 0 to 1.
+mean_temperature_c,Estimated monthly mean temperature in degrees Celsius.
+rainfall_mm,Estimated monthly rainfall in millimetres.
+relative_humidity_pct,Estimated relative humidity percentage.
+wind_speed_kmh,Estimated wind speed in kilometres per hour.
+pm25_ug_m3,Estimated PM2.5 concentration in micrograms per cubic metre.
+pm10_ug_m3,Estimated PM10 concentration in micrograms per cubic metre.
+no2_ug_m3,Estimated nitrogen dioxide concentration.
+aqi_estimate,"Illustrative AQI proxy, not a formal regulatory AQI calculation."
+population_exposed_elevated_pm25_pct,Illustrative percentage exposed to elevated PM2.5.
+population_exposed_elevated_pm25_est,Illustrative estimated number exposed.
+respiratory_consultation_rate_per_100k_year,"Illustrative annualized respiratory consultation rate per 100,000."
+respiratory_consultations_est,Illustrative monthly respiratory consultation count.
+asthma_consultation_rate_per_100k_year,"Illustrative annualized asthma consultation rate per 100,000."
+asthma_consultations_est,Illustrative monthly asthma consultation count.
+cardiovascular_admission_rate_per_100k_year,"Illustrative annualized cardiovascular admission rate per 100,000."
+cardiovascular_admissions_est,Illustrative monthly cardiovascular admission count.
+pm25_above_who_annual_guideline_flag,Descriptive comparison against the WHO annual PM2.5 guideline; not an annual compliance assessment.
+pm10_above_who_annual_guideline_flag,Descriptive comparison against the WHO annual PM10 guideline; not an annual compliance assessment.
+heat_month_flag,Illustrative flag for monthly mean temperature >=30 degrees Celsius.
+pm25_category,Descriptive PM2.5 concentration band.
